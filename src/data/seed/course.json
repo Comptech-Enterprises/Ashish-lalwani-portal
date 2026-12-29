@@ -1,0 +1,189 @@
+{
+  "instructor": {
+    "userId": "i1",
+    "name": "Academy People Team",
+    "title": "People & Culture",
+    "avgRating": 4.7,
+    "studentsCount": 248,
+    "courseCount": 1
+  },
+  "course": {
+    "courseId": "onboarding",
+    "ownerInstructorId": "i1",
+    "title": "Company Onboarding",
+    "subtitle": "Everything you need for your first 90 days",
+    "description": "A short, practical introduction to how we work. You will meet the company, set up your tools, learn the policies that protect you and our customers, and plan your first 90 days.",
+    "whatYouWillLearn": [
+      "Explain our mission, values and how teams are organised",
+      "Set up your laptop, email, calendar and chat",
+      "Use the HR portal and know where to get IT help",
+      "Follow the code of conduct and keep information secure",
+      "Handle personal data responsibly",
+      "Set goals for your first 90 days and prepare for reviews"
+    ],
+    "category": "Onboarding",
+    "level": "BEGINNER",
+    "thumbnailUrl": "",
+    "status": "PUBLISHED",
+    "sections": [
+      {
+        "sectionId": "s1",
+        "courseId": "onboarding",
+        "title": "Welcome to the Company",
+        "position": 1,
+        "lessons": [
+          {
+            "lessonId": "l1",
+            "sectionId": "s1",
+            "title": "Welcome message from the CEO",
+            "type": "VIDEO",
+            "durationSec": 83,
+            "videoAssetId": "asset-l1",
+            "position": 1
+          },
+          {
+            "lessonId": "l2",
+            "sectionId": "s1",
+            "title": "Our mission and values",
+            "type": "VIDEO",
+            "durationSec": 300,
+            "videoAssetId": "asset-l2",
+            "position": 2
+          },
+          {
+            "lessonId": "l3",
+            "sectionId": "s1",
+            "title": "How we are organised",
+            "type": "VIDEO",
+            "durationSec": 360,
+            "videoAssetId": "asset-l3",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "sectionId": "s2",
+        "courseId": "onboarding",
+        "title": "Tools & Systems",
+        "position": 2,
+        "lessons": [
+          {
+            "lessonId": "l4",
+            "sectionId": "s2",
+            "title": "Setting up your laptop",
+            "type": "VIDEO",
+            "durationSec": 420,
+            "videoAssetId": "asset-l4",
+            "position": 1
+          },
+          {
+            "lessonId": "l5",
+            "sectionId": "s2",
+            "title": "Email, calendar and chat",
+            "type": "VIDEO",
+            "durationSec": 360,
+            "videoAssetId": "asset-l5",
+            "position": 2
+          },
+          {
+            "lessonId": "l6",
+            "sectionId": "s2",
+            "title": "HR portal and payroll",
+            "type": "VIDEO",
+            "durationSec": 300,
+            "videoAssetId": "asset-l6",
+            "position": 3
+          },
+          {
+            "lessonId": "l7",
+            "sectionId": "s2",
+            "title": "Getting IT help",
+            "type": "VIDEO",
+            "durationSec": 180,
+            "videoAssetId": "asset-l7",
+            "position": 4
+          }
+        ]
+      },
+      {
+        "sectionId": "s3",
+        "courseId": "onboarding",
+        "title": "Policies & Compliance",
+        "position": 3,
+        "lessons": [
+          {
+            "lessonId": "l8",
+            "sectionId": "s3",
+            "title": "Code of conduct",
+            "type": "VIDEO",
+            "durationSec": 420,
+            "videoAssetId": "asset-l8",
+            "position": 1
+          },
+          {
+            "lessonId": "l9",
+            "sectionId": "s3",
+            "title": "Information security basics",
+            "type": "VIDEO",
+            "durationSec": 480,
+            "videoAssetId": "asset-l9",
+            "position": 2
+          },
+          {
+            "lessonId": "l10",
+            "sectionId": "s3",
+            "title": "Data privacy essentials",
+            "type": "VIDEO",
+            "durationSec": 360,
+            "videoAssetId": "asset-l10",
+            "position": 3
+          },
+          {
+            "lessonId": "l11",
+            "sectionId": "s3",
+            "title": "Leave and attendance",
+            "type": "VIDEO",
+            "durationSec": 240,
+            "videoAssetId": "asset-l11",
+            "position": 4
+          }
+        ]
+      },
+      {
+        "sectionId": "s4",
+        "courseId": "onboarding",
+        "title": "Your First 90 Days",
+        "position": 4,
+        "lessons": [
+          {
+            "lessonId": "l12",
+            "sectionId": "s4",
+            "title": "Meet your team",
+            "type": "VIDEO",
+            "durationSec": 240,
+            "videoAssetId": "asset-l12",
+            "position": 1
+          },
+          {
+            "lessonId": "l13",
+            "sectionId": "s4",
+            "title": "Goals and performance reviews",
+            "type": "VIDEO",
+            "durationSec": 420,
+            "videoAssetId": "asset-l13",
+            "position": 2
+          },
+          {
+            "lessonId": "l14",
+            "sectionId": "s4",
+            "title": "Learning and growth",
+            "type": "VIDEO",
+            "durationSec": 300,
+            "videoAssetId": "asset-l14",
+            "position": 3
+          }
+        ]
+      }
+    ]
+  }
+}

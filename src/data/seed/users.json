@@ -1,0 +1,22 @@
+[
+  {
+    "userId": "u1",
+    "name": "Priya Sharma",
+    "email": "user@gmail.com",
+    "passwordHash": "user@123",
+    "employeeId": "EMP-1001",
+    "department": "Marketing",
+    "designation": "Marketing Associate",
+    "status": "ACTIVE"
+  },
+  {
+    "userId": "u2",
+    "name": "Rahul Mehta",
+    "email": "user2@gmail.com",
+    "passwordHash": "user@123",
+    "employeeId": "EMP-1002",
+    "department": "Engineering",
+    "designation": "Software Engineer",
+    "status": "ACTIVE"
+  }
+]

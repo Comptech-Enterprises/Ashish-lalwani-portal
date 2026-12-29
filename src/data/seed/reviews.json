@@ -1,0 +1,11 @@
+[
+  {
+    "reviewId": "r1",
+    "courseId": "onboarding",
+    "userId": "u11",
+    "userName": "Ananya Iyer",
+    "rating": 5,
+    "comment": "Clear and to the point. I had my laptop and email set up on day one.",
+    "createdAt": "2026-11-18T09:30:00Z"
+  }
+]
