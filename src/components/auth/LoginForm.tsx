@@ -1,7 +1,6 @@
 'use client';
 
 import { useState } from 'react';
-import { useRouter } from 'next/navigation';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { Eye, EyeOff } from 'lucide-react';
 import { useForm } from 'react-hook-form';
@@ -25,7 +24,6 @@ const FIELDS = [
 ] as const;
 
 export function LoginForm() {
-  const router = useRouter();
   // Submitting stays disabled until React is ready, so the browser never posts the form itself.
   const hydrated = useHydrated();
   const [showPassword, setShowPassword] = useState(false);
@@ -42,7 +40,9 @@ export function LoginForm() {
   const signIn = handleSubmit(async ({ email, password }) => {
     try {
       await login(email, password);
-      router.replace('/dashboard');
+      // A full page load: in production the router would reuse the redirect to /login
+      // that it preloaded for this link while signed out.
+      window.location.replace('/dashboard');
     } catch (error) {
       const message =
         error instanceof InvalidCredentialsError
